@@ -13,12 +13,33 @@ Lo bueno de esta hormiga robótica es su precio. Utiliza materiales de bajo cost
 * [Kit Cables](https://tienda.bricogeek.com/cables/831-kit-140-cables-puente-para-prototipado.html?search_query=Kit+cables+arduino&results=12)
 * [Rollo PLA](https://tienda.bricogeek.com/filamento-pla-y-petg/1181-filamento-pla-850-1kg-negro-sakata-3d.html?search_query=filamento&results=38)
 * [Alimentación Externa Placa Arduino](https://www.amazon.es/Diymore-18650-Batería-protección-smartphone/dp/B082MFWC7H/ref=sr_1_16?adgrpid=59833404207&gclid=Cj0KCQiAqvaNBhDLARIsAH1Pq51kO-jTCNcNiR5ZL92w_tfC2DVOZm812GT5LZYAfn7L_1niHz6nKdwaAmx5EALw_wcB&hvadid=275354858365&hvdev=c&hvlocphy=1005493&hvnetw=g&hvqmt=e&hvrand=11277865119482742310&hvtargid=kwd-368544588454&hydadcr=17406_1803546&keywords=bateria%2Barduino&qid=1639842718&sr=8-16&th=1)
-* Impresora 3D
 
 ## Analisis de Coste
+- Como hemos podido comprobar, la cantidad de materiales que tenemos que comprar son pocos. Claramente, el hecho de tener que contar con una impresora 3D y rollos de PLA ya encarece mucho los proyectos, pero obviando ese gasto vemos que es un robot bastante economico.
 
+- Hay que tener en cuenta que la cantidad de servo motores que hay que comprar es de 3 y que cada uno está provisto de diferentes cabezales y tornillos para unir cabezal y servo. El comprarlos por separado, tal y como mostramos aquí, hace que el coste suba mas pero hay packs de servos o de otras marcas que son mucho más baratos.
 
+- La cantidad de tornillos necesarios para nuestra primera versión del robot es de 22 tornillos por lo que un pack de 25 unidades sería necesario.
 
+- La placa arduino ya viene provista de un cable con el que poder alimentarlo desde un pc o enchufe pero es recomendable comprar baterias para que nuestro robot sea mas autonomo.
+
+- Los cables utilizados para nuestro robot son 12, pero claramente no podemos comprar solo esa cantidad por lo que un kit de cables de diferentes tamaños seria lo idoneo.
+
+Agrupando el coste total de los materiales y teniendo en cuenta los links propuestos anteriormente, el resultado seria:
+
+| Material | Precio c/u | Unidades | Total |
+|----- |  :---:  |  :---:  |  :---:  |
+| Servo ES08A | 7 | 3 | 21 |
+| Arduino | 24.14 | 1 | 24.14 |
+| Protoboard | 2,36 | 1 | 2.36 |
+| Botón (5) | 5.08 | 1 | 5.08 |
+| Tornillos M3 (25) | 1.57 | 1 | 1.57 |
+| Pack Resistencias | 10.83 | 1 | 10.83 |
+| Kit Cables | 2.96 | 1 | 2.96 |
+| Bateria | 13.90 | 1 | 13.90 |
+| | | **TOTAL** | **81,84** |
+
+*Como ya he comentado anteriormente, el precio puede ser variable en función de la tienda y marca que utilicemos, al igual de si compramos al por mayor y no unidades sueltas.*
 
 
 
