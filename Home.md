@@ -1,4 +1,6 @@
-# HORMIGA ROBÓTICA.
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/banner/inicio.png" alt="drawing" width="1200"/>
+
+## HORMIGA ROBÓTICA.
 
 Hola!
 
