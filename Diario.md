@@ -1,6 +1,4 @@
-Basándonos en las patas de la hormiga Arduino Ant, queríamos reducir su tamaño aproximadamente la mitad, además de poder conseguir una locomoción utilizando el menor número de servos.
-
-# LOCOMOCIÓN
+# Locomoción
 
 ## Movimiento en Trienio
 
@@ -47,7 +45,7 @@ Movimiento patas centrales - soporte:
 <img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/pata_central.gif" alt="drawing" width="250"/>
 
 
-# ESTRUCTURA GENERAL
+# Estructura general
 
 ## Base y soportes
 
@@ -55,13 +53,13 @@ Movimiento patas centrales - soporte:
 
 ## Patas
 
-Dimesión de patas
+Basándonos en las patas de la hormiga Arduino Ant, queríamos reducir su tamaño aproximadamente la mitad, además de poder conseguir una locomoción utilizando el menor número de servos.
 
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/comparativa_patas.jpeg" alt="drawing" width="600"/>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/comparativa_patas.jpeg" alt="drawing" width="500"/>
 
-Servos
+Como queríamos a su vez que el tamaño general fuera reducido, decidimos sustituir los servos MG90 por unos microservos ES08A, ya que nos porporcionaban la msima funcionalidad y su tamaño reducido ayudaba a nuestro diseño simplificado.
 
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/comparativa_motores.jpeg" alt="drawing" width="600"/>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/comparativa_motores.jpeg" alt="drawing" width="500"/>
 
 # Proceso de montaje
 
