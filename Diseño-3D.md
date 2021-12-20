@@ -19,7 +19,11 @@ Los primeros diseños que realizamos, que en este caso son los de las patas, ten
 
 Gracias a estos parametros, podriamos realizar una impresión mucho mas rapida y poder detectar fallos de agujeros o tamaños mas rapido. Algunas de las pruebas que realizamos fueron las siguientes:
 
-(Insertar foto patas fallidas)
+<center>
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/patas_fallidas.jpeg" alt="drawing" width="700"/>
+
+</center>
 
 Al final, los parametros de impresión que utilizamos para las piezas finales fueron los siguientes:
 * Velocidad de 45mm/s
