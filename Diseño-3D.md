@@ -30,9 +30,22 @@ Por último, habría que importarlas a FreeCad donde usariamos la herramienta de
 
 <center>
 
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/iamges/patas.png" alt="drawing" width="700"/>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/patas.png" alt="drawing" width="500"/>
 
 </center>
+
+## Patas Pivote
+Una vez diseñadas las primeras patas, tendriamos que realizar las patas que se encuentran en medio del robot, las cuales utiliza para pivotar y poder usar solo una pata delantera y otra trasera para moverse.
+
+Siguiendo el diseño anterior, utilizariamos el mismo cabezal y por tanto los mismos agujeros y medidas para empezar a diseñar las patas. 
+
+<center>
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/figures/base_pata.png" alt="drawing" width="700"/>
+
+</center>
+
+Ahora, a diferencia de las otras patas, en esta si podremos realizar el diseño de una sola vez y usar la herramienta Extrusar de Freecad para darle grosor. Habrá que tener en cuenta la altura de las anteriores patas, que en este caso eran de 6cm, para que así la hormiga no esté descompensada en altura.
 
 ## Impresión 3D
 Gracias a la universidad, hemos podido imprimir en las impresoras Sigma D25, y también, gracias a la asociación Robotech, hemos podido realizar algunas pruebas de impresión en las Ender 3.
