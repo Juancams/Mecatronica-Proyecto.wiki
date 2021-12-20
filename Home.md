@@ -15,7 +15,7 @@ El primer prototipo en el que pensábamos inspirarnos fue en el proyecto de [How
 
 <center>
 
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/arduino_ant.jpg" alt="drawing" width="700"/>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/arduino_ant.jpg" alt="drawing" width="500"/>
 
 </center>
 
@@ -23,7 +23,7 @@ El proposito común que teníamos era conseguir un robot medianamente pequeño, 
 
 No vimos oportunidad de reutilizar dicho proyecto y adaptárlo a lo que queríamos, por ello decidimos contruirlo y montarlo desde 0 a nuestro gusto, siguiendo un prototipo similar al que plantea [Freenove Robot Ant Kit](https://github.com/Freenove/Freenove_Robot_Ant_Kit).
 
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/freenove_ant.png" alt="drawing" width="700"/>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/freenove_ant.png" alt="drawing" width="500"/>
 
 Nuestra hormiga no es tan avanzada como el ejemplo anterior, pero si hemos conseguido un modelo dotado de movimiento, usando tres micro servos 180ª, una placa arduino y piezas impresas en 3D.
 
@@ -31,6 +31,6 @@ Si te interesa conocer su funcionamiento o quieres construirla, te dejamos un hi
 
 Sigue leyendo!
 
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/robot_completo.jpeg" alt="drawing" width="700"/>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/robot_completo_recortado.png" alt="drawing" width="500"/>
 
 
