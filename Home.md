@@ -35,4 +35,12 @@ Sigue leyendo!
 
 <img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/robot_completo_recortado.png" alt="drawing" width="500"/>
 
+## Agradecimientos
 
+Nuestra hormiga se llama The Stealer debido a que todos los materiales que hemos utilizado han sido prestados (The Borrower no tiene tanta chispa).
+
+Queríamos agradecer principalmente a Robotech por prestarnos cables, Arduino y Protoboard.
+
+Agradecimientos a Juan González por prestarnos los conocimientos, micro servos y sus cabezales correspondientes. También por darnos la oportunidad de tener la libertad de hacer cualquier proyecto en una asignatura.
+
+Finalmente, agradecimientos a la universidad por prestarnos el Laboratorio de Robótica por las impresoras 3D.
