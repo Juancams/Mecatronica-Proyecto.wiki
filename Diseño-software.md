@@ -20,9 +20,56 @@ for (pos = 94; pos <= 124; pos++) {
     delay(10);
 }
 ```
-Como podemos observar, giramos el servo 30º en sentido antihorario, este movimiento se vería reflejado solo en las patas que desplazan nuestro robot de la siguiente manera:
+Como podemos observar, giramos los servos de las patas delanteras y traseras 30º en sentido antihorario, este movimiento se vería reflejado solo en las patas que desplazan nuestro robot de la siguiente manera:
 <center>
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/servo1_angulos.png" alt="drawing" width="200"/>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/servo1_angulo.png" alt="drawing" width="300"/>
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/servo2.png" alt="drawing" width="300"/>
+</center>
+
+Una vez realizado este movimiento hasta su máxima amplitud, debemos girar el servo de las patas pivote 20º para así elevar un lateral de nuestra hormiga y permitir que en la siguiente ejecución, las patas al arrastrarse en dirección contraria hagan que nuestro robot se desplace:
+```
+for (pos = 102; pos <= 122; pos++) {
+    servo2.write(pos);
+    delay(10);
+}
+
+```
+El resto de ejecuciones serán repetitivas constando de 4 pasos diferentes a llevar a cabo, y sin volver a tener en cuenta el punto de inicio de nuestros servos como hicimos en la primera ejecución.
+
+El primer bucle hace que nuestros servos de desplazamiento giren 60º en sentido horario, una vez terminado, volvemos a pivotar con el siguiente bucle:
+```
+for (pos = 124; pos >= 64; pos--) {
+    servo1.write(pos);
+    servo3.write(pos);
+    delay(10); // Wait for 15 millisecond(s)
+}
+
+for (pos = 122; pos >= 82; pos--) {
+    servo2.write(pos);
+    delay(10); // Wait for 15 millisecond(s)
+}
+```
+<center>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/servo2_angulo.png" alt="drawing" width="300"/>
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/servo3.png" alt="drawing" width="300"/>
+</center>
+A continuación hacemos que nuestros servos de desplazamiento giren 60º en sentido antihorario y una vez terminado, volvemos a pivotar con el siguiente bucle:
+```
+for (pos = 64; pos <= 124; pos++) {
+    servo1.write(pos);
+    servo3.write(pos);
+    delay(10); // Wait for 15 millisecond(s)
+}
+
+for (pos = 82; pos <= 122; pos++) {
+    servo2.write(pos);
+    delay(10); // Wait for 15 millisecond(s)
+}
+```
+<center>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/servo3_angulo.png" alt="drawing" width="300"/>
 
 <img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/servo2.png" alt="drawing" width="300"/>
 </center>
