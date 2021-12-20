@@ -12,6 +12,8 @@ Nosotros estamos muy contentos con el resultado que hemos conseguido alcanzar, p
 
 * Los tornillos han sido un problema recurrente en nuestro proyecto. Una autocrítica grupal que tenemos es que no hemos utilizado tornillos convencionales de ferretería, si no que hemos reutilizado unos más finos pertenecientes a unos motores que nos dejó prestado Robotech. La solución a esto sería tener en cuenta cuáles son los materiales más accesibles en este sentido y diseñar a partir de ellos.
 
+* Hemos hecho uso de una batería portable para alimentar el Arduino, pero, al ejecutar el comportamiento de la hormiga, la posición del cable (el peso de este) condiciona un poco su movimiento. Para futuras versiones, nos gustaría incluir una alimentación propia (Batería Lipo) en el robot, así ya no contamos con este problema.
+
 ***
 
 Finalmente, pensamos que, como proyecto base, hemos hecho un buen trabajo. 
