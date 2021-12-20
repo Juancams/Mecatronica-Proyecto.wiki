@@ -97,7 +97,7 @@ La base que teníamos impresa de la hormiga Arduino Ant era el doble del tamaño
 
 El diseño es bastante simple, consta de dos bases a las que anclamos los motores y, con ayuda de unos soportes, conseguimos unir las dos partes del robot en una para conseguir el prototipo.
 
-El problema que tuvimos esta vez no fueron los tornillos, si no el diseño que teníamos de los conectores auxiliares para conectar las dos bases y las bases individuales en sí.
+El problema que tuvimos esta vez no fueron los tornillos, si no el diseño que teníamos tanto de los conectores auxiliares para conectar las dos bases como de las propias bases en sí.
 
 Los conectores estaban huecos por dentro para facilitar su impresión pero nos pasamos de dimensión del cilindro de dentro y los tornillos no conseguían sostener / unir las dos superficies con estos conectores. La solución fue reimprimirlos con un agujero mas pequeño que se adaptase a los que teníamos en las bases.
 
@@ -105,10 +105,12 @@ Las bases individuales tenían en hueco donde iba el servo pero era demasiado pe
 
 <img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/base_fallida.jpeg" alt="drawing" width="500"/>
 
-Tuvimos que volver a reimprimir las bases, simplificándolas un poco, consiguiendo ya el modelo final de la hormiga.
+Tuvimos que volver a reimprimirlas, simplificándolas un poco, consiguiendo tener ya las partes principales de la hormiga:
 
 <img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/robot_bases.png" alt="drawing" width="700"/>
 
-El resultado final no es el más elegante, pero si el más sencillo que hemos encontrado.
+Arreglando el error que tuvimos con los conectores, conseguimos unir la hormiga mediante la base superior.
+
+El resultado final no es el más elegante, pero si el más sencillo que hemos encontrado para satisfacer los requerimientos principales.
 
 <img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/robot_completo_recortado.png" alt="drawing" width="500"/>
