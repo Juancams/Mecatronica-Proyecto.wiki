@@ -3,7 +3,7 @@
 ## Introducción
 El modelado 3D fue una de las partes más importantes de este proyecto, ya que sin ello no tendriamos ningún robot sobre el que hablar.
 
-Como hemos comentado en el apartado Home, la idea de realizar una hormiga robótica surge [How to Mechatronics - Arduino Ant Hexapod](https://howtomechatronics.com/projects/arduino-ant-hexapod-robot/), pero la idea de este proyecto era la reducción de la cantidad de servomotores utilizados y por tanto en el tamaño de esta. Basandonos en el robot [Freenove Robot Ant Kit](https://github.com/Freenove/Freenove_Robot_Ant_Kit), el robot que hemos modelado ha sido el siguiente:
+Como hemos comentado en el apartado Home, la idea de realizar una hormiga robótica surge de [How to Mechatronics - Arduino Ant Hexapod](https://howtomechatronics.com/projects/arduino-ant-hexapod-robot/), pero la idea de este proyecto era la reducción de la cantidad de servomotores utilizados y por tanto en el tamaño de este. Basandonos en el robot [Freenove Robot Ant Kit](https://github.com/Freenove/Freenove_Robot_Ant_Kit), el robot que hemos modelado ha sido el siguiente:
 
 <center>
 
@@ -24,7 +24,7 @@ Para poder realizarlas, primero teniamos que escoger un cabezal. El cabezal que 
 
 [**svg**](https://github.com/Juancams/Mecatronica-Proyecto/blob/main/figures/base_pata.svg)
 
-Ahora, habria que extender las patas para que el robot no fuese tan pequeó, que sobresaliesen un poco por fuera. A parte de extenderlo, decidimos darle esa forma para que pareciesen mas unas patas de hormiga.
+Ahora, habria que extender las patas para que el robot no fuese tan pequeño, que sobresaliesen un poco por fuera. A parte de extenderlo, decidimos darle esa forma para que pareciesen mas unas patas de hormiga.
 
 <center>
 
@@ -34,7 +34,7 @@ Ahora, habria que extender las patas para que el robot no fuese tan pequeó, que
 
 [**svg**](https://github.com/Juancams/Mecatronica-Proyecto/blob/main/figures/base_pata2.svg)
 
-Por último, habría que importarlas a FreeCad donde usariamos la herramienta de extrusión para darle grosor y le añadiriamos a sus extremos unas patas mas largas, con lo que conseguiriamos que nuestro robot tuviese una altura de unos 6cm. Ademas, le añadiriamos una pequeña bolita al final para representar "el pie" de la pata.
+Por último, habría que importarlas a FreeCad donde usariamos la herramienta de extrusión para darle grosor y le añadiriamos a sus extremos unas patas mas largas, con lo que conseguiriamos que nuestro robot tuviese una altura de unos 6cm. Ademas, le añadiriamos una pequeña bolita al final para representar "el pie" de la pata y que no se resbalase con tanta facilidad.
 
 <center>
 
@@ -144,7 +144,7 @@ Los primeros diseños que realizamos, que en este caso son los de las patas, ten
 
 </center>
 
-Gracias a estos parametros, podriamos realizar una impresión mucho mas rapida y poder detectar fallos de agujeros o tamaños mas rapido. Algunas de las pruebas que realizamos fueron las siguientes:
+Gracias a estos parametros, podriamos realizar una impresión mucho mas rapida y poder detectar fallos de agujeros o tamaños mas rapido. Algunas de las pruebas que realizamos:
 
 <center>
 
