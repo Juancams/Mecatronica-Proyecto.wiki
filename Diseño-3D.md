@@ -61,6 +61,41 @@ Una vez realizado el diseño 2D, lo pasaremos a FreeCad para utilizar la herrami
 
 </center>
 
+## Bases, Top y Conectores Auxiliares
+Por último, tendremos que diseñar las piezas donde se colocaran los servomotores, placa arduino y protoboard. Además, para que el robot no se nos desmonte y esten todas las piezas unidas, diseñaremos unos pequeños conectores auxiliares para unirlas.
+
+Empezando por el Top, tendremos que darle una medida idonea para que entren tanto el arduino como la protoboard. Para este caso, la medida establecida ha sido de 162mm de largo y 60mm de ancho.
+
+<center>
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/figures/top.png" alt="drawing" width="500"/>
+
+</center>
+
+El resultado al usar la herramienta de extrusión de Freecad y darle grosor ha sido el siguiente:
+
+<center>
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/top.png" alt="drawing" width="500"/>
+
+</center>
+
+Ahora, habría que diseñar dos bases en las que se tuviera en cuenta el hueco de los servos. Además, la medida total de estas dos bases y dejando una pequeña separación en medio para las patas pivote no podría superar los 160mm.
+
+<center>
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/figures/base.png" alt="drawing" width="500"/>
+
+</center>
+
+Además, al usar la función de extrusión en Freecad, hay que realizarle un pequeño agujero para el microservo que está tumbado y que será usado para las patas pivotes. El resultado será el siguiente:
+
+<center>
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/base.png" alt="drawing" width="500"/>
+
+</center>
+
 ## Impresión 3D
 Gracias a la universidad, hemos podido imprimir en las impresoras Sigma D25, y también, gracias a la asociación Robotech, hemos podido realizar algunas pruebas de impresión en las Ender 3.
 
