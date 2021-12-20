@@ -22,7 +22,7 @@ for (pos = 94; pos <= 124; pos++) {
 ```
 Como podemos observar, giramos el servo 30º en sentido antihorario, este movimiento se vería reflejado solo en las patas que desplazan nuestro robot de la siguiente manera:
 <center>
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/servo1_angulos.png" alt="drawing" width="50"/>
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/flecha.jpg" alt="drawing" width="50"/>
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/servo2.png" alt="drawing" width="50"/>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/servo1_angulos.png" alt="drawing" width="200"/>
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/servo2.png" alt="drawing" width="300"/>
 </center>
