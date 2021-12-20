@@ -17,12 +17,12 @@ Todo esto traducido en código se reduce a lo siguiente:
 for (pos = 94; pos <= 124; pos++) {
     servo1.write(pos);
     servo3.write(pos);
-    delay(10); // Wait for 15 millisecond(s)
+    delay(10);
 }
 ```
 Como podemos observar, giramos el servo 30º en sentido antihorario, este movimiento se vería reflejado solo en las patas que desplazan nuestro robot de la siguiente manera:
 <center>
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/servo1_angulos.png" alt="drawing" width="700"/>
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/flecha.jpg" alt="drawing" width="700"/>
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/servo2.png" alt="drawing" width="700"/>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/servo1_angulos.png" alt="drawing" width="50"/>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/flecha.jpg" alt="drawing" width="50"/>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/servo2.png" alt="drawing" width="50"/>
 </center>
