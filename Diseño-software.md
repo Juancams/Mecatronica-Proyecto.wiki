@@ -96,5 +96,5 @@ El siguiente gif representa el funcionamiento de nuestro circuito ilustrado en l
 
 
 <center>
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/tinker_ant.gif" alt="drawing" width="400" height="600"/>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/tinker_ant.gif" alt="drawing" width="500" height="600"/>
 </center>
