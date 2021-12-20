@@ -3,6 +3,10 @@
 ## Introducción
 En este apartado vamos a demostrar cómo hemos acoplado y unido todas las piezas que componen nuestro robot, así como es proceso de montaje de la hormiga paso a paso.
 
+<center>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/despiece0.jpeg" alt="drawing" width="1000"/>
+</center>
+
 ## Despiece
 En las siguientes imagenes, observamos los primeros pasos que dimos para montar la hormiga. En primer lugar, atornillamos nuestros servos a las bases delantera y trasera.
 
