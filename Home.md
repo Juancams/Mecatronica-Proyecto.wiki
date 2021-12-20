@@ -43,4 +43,6 @@ Queríamos agradecer principalmente a Robotech por prestarnos cables, Arduino y 
 
 Agradecimientos a Juan González por prestarnos los conocimientos, micro servos y sus cabezales correspondientes. También por darnos la oportunidad de tener la libertad de hacer cualquier proyecto en una asignatura.
 
-Finalmente, agradecimientos a la universidad por prestarnos el Laboratorio de Robótica por las impresoras 3D.
+Finalmente, agradecimientos a la universidad por prestarnos el Laboratorio de Robótica para darle uso a las impresoras 3D.
+
+Un saludo!
