@@ -14,17 +14,21 @@ Para poder realizarlas, primero teniamos que escoger un cabezal. El cabezal que 
 
 <center>
 
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/figures/base_pata.png" alt="drawing" width="500"/>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/figures/base_pata.png" alt="drawing" width="500" title="Hola"/>
 
 </center>
+
+[**svg**](https://github.com/Juancams/Mecatronica-Proyecto/blob/main/figures/base_pata.svg)
 
 Ahora, habria que extender las patas para que el robot no fuese tan pequeó, que sobresaliesen un poco por fuera. A parte de extenderlo, decidimos darle esa forma para que pareciesen mas unas patas de hormiga.
 
 <center>
 
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/figures/base_pata2.png" alt="drawing" width="700"/>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/figures/base_pata2.png" alt="drawing" width="500"/>
 
 </center>
+
+[**svg**](https://github.com/Juancams/Mecatronica-Proyecto/blob/main/figures/base_pata2.svg)
 
 Por último, habría que importarlas a FreeCad donde usariamos la herramienta de extrusión para darle grosor y le añadiriamos a sus extremos unas patas mas largas, con lo que conseguiriamos que nuestro robot tuviese una altura de unos 6cm. Ademas, le añadiriamos una pequeña bolita al final para representar "el pie" de la pata.
 
@@ -45,13 +49,17 @@ Siguiendo el diseño anterior, utilizariamos el mismo cabezal y por tanto los mi
 
 </center>
 
+[**svg**](https://github.com/Juancams/Mecatronica-Proyecto/blob/main/figures/base_pata.svg)
+
 Ahora, habrá que tener en cuenta la altura de las anteriores patas, que en este caso eran de 6cm, para que así la hormiga no esté descompensada en altura.
 
 <center>
 
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/figures/base_pivote.png" alt="drawing" width="700"/>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/figures/base_pivote.png" alt="drawing" width="500"/>
 
 </center>
+
+[**svg**](https://github.com/Juancams/Mecatronica-Proyecto/blob/main/figures/base_pivote.svg)
 
 Una vez realizado el diseño 2D, lo pasaremos a FreeCad para utilizar la herramienta de extrusión y darle grosor a la pieza. Añadiremos "los pies" a la pata y esta vez tendrá un pelin mas de altura la pata ya que en estado de reposo no tienen que estar las 6 patas apoyadas.
 
@@ -72,6 +80,8 @@ Empezando por el Top, tendremos que darle una medida idonea para que entren tant
 
 </center>
 
+[**svg**](https://github.com/Juancams/Mecatronica-Proyecto/blob/main/figures/top.svg)
+
 El resultado al usar la herramienta de extrusión de Freecad y darle grosor ha sido el siguiente:
 
 <center>
@@ -88,11 +98,21 @@ Ahora, habría que diseñar dos bases en las que se tuviera en cuenta el hueco d
 
 </center>
 
+[**svg**](https://github.com/Juancams/Mecatronica-Proyecto/blob/main/figures/base.svg)
+
 Además, al usar la función de extrusión en Freecad, hay que realizarle un pequeño agujero para el microservo que está tumbado y que será usado para las patas pivotes. El resultado será el siguiente:
 
 <center>
 
 <img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/base.png" alt="drawing" width="500"/>
+
+</center>
+
+Y ahora, crearemos los conectores auxiliares. Para ello usaremos directamente Freecad y le hacemos un orificio del grosor de tornillo que estamos usando, que en este caso es de 3mm. El resultado es el siguiente:
+
+<center>
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/auxiliar.png" alt="drawing" width="150"/>
 
 </center>
 
