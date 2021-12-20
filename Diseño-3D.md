@@ -3,7 +3,7 @@
 ## Introducción
 El modelado 3D fue una de las partes más importantes de este proyecto, ya que sin ello no tendriamos ningún robot sobre el que hablar.
 
-Como hemos comentado en el apartado Home, la idea de realizar una hormiga robótica surge de la arduino Ant, pero la idea de este proyecto era la reducción de la cantidad de servomotores utilizados y por tanto en el tamaño de esta. Basandonos en el robot Freenove Robot Ant Kit, el robot que hemos modelado ha sido el siguiente:
+Como hemos comentado en el apartado Home, la idea de realizar una hormiga robótica surge [How to Mechatronics - Arduino Ant Hexapod](https://howtomechatronics.com/projects/arduino-ant-hexapod-robot/), pero la idea de este proyecto era la reducción de la cantidad de servomotores utilizados y por tanto en el tamaño de esta. Basandonos en el robot [Freenove Robot Ant Kit](https://github.com/Freenove/Freenove_Robot_Ant_Kit), el robot que hemos modelado ha sido el siguiente:
 
 <center>
 
@@ -131,7 +131,7 @@ Y ahora, crearemos los conectores auxiliares. Para ello usaremos directamente Fr
 [**FCStd**](https://github.com/Juancams/Mecatronica-Proyecto/blob/main/3D_Models/freecad/auxiliares.FCStd)
 
 ## Impresión 3D
-Gracias a la universidad, hemos podido imprimir en las impresoras Sigma D25, y también, gracias a la asociación Robotech, hemos podido realizar algunas pruebas de impresión en las Ender 3.
+Gracias a la universidad, hemos podido imprimir en las impresoras [Sigma D25](https://www.bcn3d.com/es/bcn3d-sigma-d25/), y también, gracias a la asociación [Robotech](https://twitter.com/robotech_urjc), hemos podido realizar algunas pruebas de impresión en las [Creality Ender 3](https://www.creality.com/es/goods-detail/ender-3-3d-printer).
 
 Los primeros diseños que realizamos, que en este caso son los de las patas, tenian los siguientes parametros:
 * Velocidad de 80mm/s
@@ -148,7 +148,7 @@ Gracias a estos parametros, podriamos realizar una impresión mucho mas rapida y
 
 <center>
 
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/patas_fallidas.jpeg" alt="drawing" width="700"/>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/patas_fallidas.jpeg" alt="drawing" width="500"/>
 
 </center>
 
@@ -164,16 +164,16 @@ Al final, los parametros de impresión que utilizamos para las piezas finales fu
 </center>
 
 ## Piezas
-* 2 Patas -> stl
-* 1 Pata Pivote -> stl
-* 1 Base Delantera -> stl
-* 1 Base Trasera -> stl
-* 1 Top -> stl
-* 8 Auxiliares -> stl
+* 2 Patas: [stl](https://github.com/Juancams/Mecatronica-Proyecto/blob/main/3D_Models/stl/Patas_Movimiento.stl)
+* 1 Pata Pivote: [stl](https://github.com/Juancams/Mecatronica-Proyecto/blob/main/3D_Models/stl/Patas_Apoyo.stl)
+* 1 Base Delantera: [stl](https://github.com/Juancams/Mecatronica-Proyecto/blob/main/3D_Models/stl/Base_Delantera.stl)
+* 1 Base Trasera: [stl](https://github.com/Juancams/Mecatronica-Proyecto/blob/main/3D_Models/stl/Base_Trasera.stl)
+* 1 Top: [stl](https://github.com/Juancams/Mecatronica-Proyecto/blob/main/3D_Models/stl/Top.stl)
+* 8 Auxiliares: [stl](https://github.com/Juancams/Mecatronica-Proyecto/blob/main/3D_Models/stl/Auxiliar.stl)
 
 <center>
 
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/piezas.png" alt="drawing" width="700"/>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/piezas.png" alt="drawing" width="500"/>
 
 </center>
 
