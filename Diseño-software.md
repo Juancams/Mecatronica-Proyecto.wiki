@@ -55,6 +55,7 @@ for (pos = 122; pos >= 82; pos--) {
 
 <img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/servo3.png" alt="drawing" width="300"/>
 </center>
+
 A continuación hacemos que nuestros servos de desplazamiento giren 60º en sentido antihorario y una vez terminado, volvemos a pivotar con el siguiente bucle:
 ```
 for (pos = 64; pos <= 124; pos++) {
@@ -68,6 +69,7 @@ for (pos = 82; pos <= 122; pos++) {
     delay(10); // Wait for 15 millisecond(s)
 }
 ```
+
 <center>
 <img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/servo3_angulo.png" alt="drawing" width="300"/>
 
