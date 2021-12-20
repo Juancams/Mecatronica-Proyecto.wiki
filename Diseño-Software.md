@@ -39,7 +39,7 @@ for (pos = 102; pos <= 122; pos++) {
 Poniendo a la hormiga en la siguiente situación:
 
 <center>
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/robot_completo.jpeg" alt="drawing" width="400"/>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/robot_completo_recortado.png" alt="drawing" width="400"/>
 </center>
 
 * El resto de ejecuciones serán repetitivas constando de 4 pasos diferentes a llevar a cabo, y sin volver a tener en cuenta el punto de inicio de nuestros servos como hicimos en la primera ejecución.
@@ -100,3 +100,5 @@ El siguiente gif representa el funcionamiento de nuestro circuito ilustrado en l
 <center>
 <img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/tinker_ant.gif" alt="drawing" width="600" height="600"/>
 </center>
+
+[Arduino](https://github.com/Juancams/Mecatronica-Proyecto/blob/main/code/ant_code.ino) [Tinkercad](https://github.com/Juancams/Mecatronica-Proyecto/blob/main/code/ant_code_tinker.ino)
