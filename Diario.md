@@ -47,6 +47,11 @@ En cuanto a las patas centrales, sirven más para dar rigidez a la hormiga e ir 
 
 Este último mecanismo nos suponía un reto tanto harware como software, teníamos que encontrar una manera de conseguir anclar las extremidades a los servos y coordinarlos para conseguir una locomoción completa.
 
+***
+Finalmente, la locomoción que decidimos aplicar a nuestro robot ha sido la úlitma que hemos explicado. Nos gustó la metodología de poder aplicar la base de la pinza simétrica a una cosa completamente distinta. Queríamos probar a ver si eramos capaces de conseguir el mismo resultado (movimiento) utilizando únicamente 3 servos, reduciéndolos a la mitad de los que tendría una hormiga convencional.
+
+A su vez, nos gustaba la idea de poder considerar esta hormiga como "propia". Nos hemos basado en dos proyectos totalmente distintos, consiguiendo un resultado que se distingue de los demás.
+
 
 ## Estructura general
 
@@ -84,10 +89,20 @@ Después de varias tomas, conseguimos imprimir las patas, aunque ahora los aguer
 
 ### Base y soportes
 
+La base que teníamos impresa de la hormiga Arduino Ant era el doble del tamaño que nosotros pretendíamos tener.
+
 <img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/comparativa_bases.jpeg" alt="drawing" width="600"/>
 
-# Proceso de montaje
+El diseño es bastante simple, consta de dos bases a las que anclamos los motores y, con ayuda de unos soportes, conseguimos unir las dos partes del robot en una para conseguir el prototipo.
+
+El problema que tuvimos esta vez no fueron los tornillos, si no que las bases individuales tenían en hueco donde iba el servo demasiado pequeño y no encajaba.
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/base_fallida.jpeg" alt="drawing" width="500"/>
+
+Finalmente, volvimos a reimprimir las bases, simplificándolas un poco, y ya uniendo las dos partes de la hormiga.
 
 <img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/robot_bases.png" alt="drawing" width="700"/>
+
+El resultado final no es el más elegante, pero si el más sencillo que hemos encontrado.
 
 <img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/robot_completo_recortado.png" alt="drawing" width="500"/>
