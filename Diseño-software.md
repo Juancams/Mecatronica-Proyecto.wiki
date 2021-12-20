@@ -40,7 +40,7 @@ Poniendo a la hormiga en la siguiente situación:
 <img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/robot_completo.jpeg" alt="drawing" width="400"/>
 </center>
 
-El resto de ejecuciones serán repetitivas constando de 4 pasos diferentes a llevar a cabo, y sin volver a tener en cuenta el punto de inicio de nuestros servos como hicimos en la primera ejecución.
+* El resto de ejecuciones serán repetitivas constando de 4 pasos diferentes a llevar a cabo, y sin volver a tener en cuenta el punto de inicio de nuestros servos como hicimos en la primera ejecución.
 
 El primer bucle hace que nuestros servos de desplazamiento giren 60º en sentido horario, una vez terminado, volvemos a pivotar con el siguiente bucle:
 ```
@@ -79,4 +79,22 @@ for (pos = 82; pos <= 122; pos++) {
 <img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/servo3_angulo.png" alt="drawing" width="300"/>
 
 <img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/servo2.png" alt="drawing" width="300"/>
+</center>
+
+## Botón activar/desactivar
+Hemos incorporado a su vez un botón que nos permite empezar la ejecución y pararla pulsándolo.
+Lo hemos implementado mediante interrupciones, que es un mecanismo que permite asociar una función a la ocurrencia de un determinado evento, que en este caso es pulsar el botón. Esta función de callback asociada se denomina ISR y gracias al parámetro _RISING_, el cual indica que el evento ocurre en el flanco de subida de LOW a HIGH, conseguimos entrar al callback cada vez que se pulse:
+```
+void callback_BUTTON()
+{
+  move_ant = !move_ant;
+}
+```
+Como podemos observar en el código, cada vez que se pulse el botón, el estado de la hormiga cambiará; si se encontraba en movimiento se parará, y si estaba parada se pondrá en movimiento.
+
+El siguiente gif representa el funcionamiento de nuestro circuito ilustrado en la plataforma Tinkercad, los angulos al haberse calibrado, en tinkercad no salen alineados como en la realidad:
+
+
+<center>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/tinker_ant.gif" alt="drawing" width="300"/>
 </center>
