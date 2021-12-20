@@ -101,7 +101,7 @@ El problema que tuvimos esta vez no fueron los tornillos, si no el diseño que t
 
 Los conectores estaban huecos por dentro para facilitar su impresión pero nos pasamos de dimensión del cilindro de dentro y los tornillos no conseguían sostener / unir las dos superficies con estos conectores. La solución fue reimprimirlos con un agujero mas pequeño que se adaptase a los que teníamos en las bases.
 
-Las bases individuales tenían en hueco donde iba el servo pero era demasiado pequeño y no encajaba.
+Las bases individuales tenían en hueco donde iba el servo pero era demasiado pequeño y no encajaba:
 
 <img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/base_fallida.jpeg" alt="drawing" width="500"/>
 
