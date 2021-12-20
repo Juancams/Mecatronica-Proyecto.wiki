@@ -2,7 +2,7 @@
 
 En esta página vamos a llevar un registro de todos los diseños, progresos y problemas que hemos tenido durante la construcción de la hormiga.
 
-Hemos decidido dividir los contenidos en tres grupos principales: Locomoción, Estructura General y Proceso de Montaje.
+Hemos decidido dividir los contenidos en tres grupos principales: Locomoción y Estructura General.
 
 ## Locomoción
 
