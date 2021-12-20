@@ -1,0 +1,1 @@
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/banner/conclusiones.png" alt="drawing" width="1200"/>
