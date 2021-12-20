@@ -48,8 +48,6 @@ En cuanto a las patas centrales, sirven más para dar rigidez a la hormiga e ir 
 Este último mecanismo nos suponía un reto tanto harware como software, teníamos que encontrar una manera de conseguir anclar las extremidades a los servos y coordinarlos para conseguir una locomoción completa.
 
 
-
-
 ## Estructura general
 
 La estructura general de nuestro robot se basa en una hormiga simplificada, donde los únicos actuadores que tenemos por el momento son los servos.
@@ -64,11 +62,19 @@ Basándonos en las patas de la hormiga Arduino Ant, queríamos reducir su tamañ
 
 A su vez, teníamos que tener en cuenta que el diseño no iba a ser exactamente como el que se muestra en la imagen superior, si no que tendería a una forma de U invertida para poder tener dos patas en una sola pieza.
 
-FOTO DE LAS PATAS SOLAS
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/dise%C3%B1o_final_patas.png" alt="drawing" width="600"/>
 
-Otra variante que teníamos en cuenta era el tamaño de los servos.
+Otra variante que teníamos en cuenta era el tamaño de los servos:
 
 <img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/comparativa_motores.jpeg" alt="drawing" width="500"/>
+
+_Comparativa entre el servo MG90 y el micro servo ES08A_
+
+La idea de nuestra hormiga robótica era que fuera bastante pequeña y lo más ligera posible, para que el robot se pudiera sostener únicamente sobre las patas impresas (las cuales no cuentan con una gran anchura). Con todo esto, decidimos optar por los micro servos ES08A, los cuales nos aportaban la misma funcionalidad pero se relacionaban más con la idea que teníamos en mente.
+
+Finalmente, con el diseño de las patas propuesto anteriormente, conseguimos imprimirlas.
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/patas_impresas.jpeg" alt="drawing" width="500"/>
 
 ### Base y soportes
 
