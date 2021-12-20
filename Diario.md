@@ -1,13 +1,5 @@
 Basándonos en las patas de la hormiga Arduino Ant, queríamos reducir su tamaño aproximadamente la mitad, además de poder conseguir una locomoción utilizando el menor número de servos.
 
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/comparativa_patas.jpeg" alt="drawing" width="600"/>
-
-En la asignatura de Mecatrónica nos enseñaron un modelo de una pinza que conseguía abrir y cerrar utilizando un único motor. Con la ayuda de unos engranajes unidos al servo, las pinzas se comportan en una simetría inversa, abriendo y cerrando.
-
-** Imagen pinzas **
-
-Lo que se nos ocurrió fue algo similar a ese planteamiento, utilizar algún tipo de simetría para poder mover varias extremidades con uno o varios motores.
-
 # LOCOMOCIÓN
 
 ## Movimiento en Trienio
@@ -34,6 +26,45 @@ Además, no conseguíamos visualizar del todo si iba a conseguir mover el robot.
 
 ## Movimiento estilo Persona
 
+En la asignatura de Mecatrónica nos enseñaron un modelo de una pinza que conseguía abrir y cerrar utilizando un único motor. Con la ayuda de unos engranajes unidos al servo, las pinzas se comportan en una simetría inversa, abriendo y cerrando.
+
+Diseño de una pinza simple de Juan González:
+
+<img src="https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/S03/pinza-simple-sim-04.png" alt="drawing" width="600"/>
+
+Lo que se nos ocurrió fue algo similar a ese planteamiento, utilizar algún tipo de simetría para poder mover varias extremidades con uno o varios motores.
+
 Para esta locomoción, las patas delanteras y traseras se moverían similar a como lo hace una persona: primero adelantar una extremidad y luego la otra. Las patas centrales simplemente servirían de apoyo.
 
 Este es el modelo que más se nos acercaba a la simetría que tenía la pinza explicada al principio.
+
+Movimiento aproximado patas delanteras y traseras:
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/pata_delantera.gif" alt="drawing" width="400"/>
+
+Movimiento patas centrales - soporte:
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/pata_central.gif" alt="drawing" width="250"/>
+
+
+# ESTRUCTURA GENERAL
+
+## Base y soportes
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/comparativa_bases.jpeg" alt="drawing" width="600"/>
+
+## Patas
+
+Dimesión de patas
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/comparativa_patas.jpeg" alt="drawing" width="600"/>
+
+Servos
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/comparativa_motores.jpeg" alt="drawing" width="600"/>
+
+# Proceso de montaje
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/robot_bases.png" alt="drawing" width="600"/>
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/robot_completo.jpeg" alt="drawing" width="600"/>
