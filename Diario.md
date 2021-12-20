@@ -62,7 +62,7 @@ Basándonos en las patas de la hormiga Arduino Ant, queríamos reducir su tamañ
 
 A su vez, teníamos que tener en cuenta que el diseño no iba a ser exactamente como el que se muestra en la imagen superior, si no que tendería a una forma de U invertida para poder tener dos patas en una sola pieza.
 
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/dise%C3%B1o_final_patas.png" alt="drawing" width="600"/>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/freecad_final_patas.png" alt="drawing" width="600"/>
 
 Otra variante que teníamos en cuenta era el tamaño de los servos:
 
