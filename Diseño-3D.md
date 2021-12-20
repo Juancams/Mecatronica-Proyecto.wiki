@@ -14,7 +14,7 @@ Para poder realizarlas, primero teniamos que escoger un cabezal. El cabezal que 
 
 <center>
 
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/figures/base_pata.png" alt="drawing" width="700"/>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/figures/base_pata.png" alt="drawing" width="500"/>
 
 </center>
 
@@ -41,11 +41,25 @@ Siguiendo el diseño anterior, utilizariamos el mismo cabezal y por tanto los mi
 
 <center>
 
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/figures/base_pata.png" alt="drawing" width="700"/>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/figures/base_pata.png" alt="drawing" width="500"/>
 
 </center>
 
-Ahora, a diferencia de las otras patas, en esta si podremos realizar el diseño de una sola vez y usar la herramienta Extrusar de Freecad para darle grosor. Habrá que tener en cuenta la altura de las anteriores patas, que en este caso eran de 6cm, para que así la hormiga no esté descompensada en altura.
+Ahora, habrá que tener en cuenta la altura de las anteriores patas, que en este caso eran de 6cm, para que así la hormiga no esté descompensada en altura.
+
+<center>
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/figures/base_pivote.png" alt="drawing" width="700"/>
+
+</center>
+
+Una vez realizado el diseño 2D, lo pasaremos a FreeCad para utilizar la herramienta de extrusión y darle grosor a la pieza. Añadiremos "los pies" a la pata y esta vez tendrá un pelin mas de altura la pata ya que en estado de reposo no tienen que estar las 6 patas apoyadas.
+
+<center>
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/patas_pivote.png" alt="drawing" width="500"/>
+
+</center>
 
 ## Impresión 3D
 Gracias a la universidad, hemos podido imprimir en las impresoras Sigma D25, y también, gracias a la asociación Robotech, hemos podido realizar algunas pruebas de impresión en las Ender 3.
