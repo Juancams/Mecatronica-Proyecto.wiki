@@ -8,8 +8,8 @@
 
 * [Diseño 3D](https://github.com/Juancams/Mecatronica-Proyecto/wiki/Diseño-3D)
 
-* [Diseño Software](https://github.com/Juancams/Mecatronica-Proyecto/wiki/Diseño-Software)
-
 * [Montaje](https://github.com/Juancams/Mecatronica-Proyecto/wiki/Montaje)
+
+* [Diseño Software](https://github.com/Juancams/Mecatronica-Proyecto/wiki/Diseño-Software)
 
 * [Conclusiones](https://github.com/Juancams/Mecatronica-Proyecto/wiki/Conclusiones)
