@@ -27,9 +27,14 @@ Al final, los parametros de impresión que utilizamos para las piezas finales fu
 * Altura de capa de 0.15
 
 ## Piezas
-* 2 Patas -> stl | gcode
-* 1 Pata Pivote -> stl | gcode
-* 1 Base Delantera -> stl | gcode
-* 1 Base Trasera -> stl | gcode
-* 8 Auxiliares -> stl | gcode
+* 2 Patas -> stl
+* 1 Pata Pivote -> stl
+* 1 Base Delantera -> stl
+* 1 Base Trasera -> stl
+* 8 Auxiliares -> stl
 
+<center>
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/piezas.png" alt="drawing" width="700"/>
+
+</center>
