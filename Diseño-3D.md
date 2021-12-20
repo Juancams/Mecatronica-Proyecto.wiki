@@ -9,6 +9,8 @@ Como hemos comentado en el apartado Home, la idea de realizar una hormiga robót
 
 </center>
 
+[**FCStd**](https://github.com/Juancams/Mecatronica-Proyecto/blob/main/3D_Models/freecad/robot.FCStd)
+
 ## Nuestras primeras patas
 Para poder realizarlas, primero teniamos que escoger un cabezal. El cabezal que elegimos media en torno a los 50-55 mm por lo que realizamos un primer rectangulo en la que añadiriamos los agujeros para el cabezal.
 
@@ -37,6 +39,8 @@ Por último, habría que importarlas a FreeCad donde usariamos la herramienta de
 <img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/patas.png" alt="drawing" width="500"/>
 
 </center>
+
+[**FCStd**](https://github.com/Juancams/Mecatronica-Proyecto/blob/main/3D_Models/freecad/patas.FCStd)
 
 ## Patas Pivote
 Una vez diseñadas las primeras patas, tendriamos que realizar las patas que se encuentran en medio del robot, las cuales utiliza para pivotar y poder usar solo una pata delantera y otra trasera para moverse.
@@ -69,6 +73,8 @@ Una vez realizado el diseño 2D, lo pasaremos a FreeCad para utilizar la herrami
 
 </center>
 
+[**FCStd**](https://github.com/Juancams/Mecatronica-Proyecto/blob/main/3D_Models/freecad/patas_pivote.FCStd)
+
 ## Bases, Top y Conectores Auxiliares
 Por último, tendremos que diseñar las piezas donde se colocaran los servomotores, placa arduino y protoboard. Además, para que el robot no se nos desmonte y esten todas las piezas unidas, diseñaremos unos pequeños conectores auxiliares para unirlas.
 
@@ -90,6 +96,8 @@ El resultado al usar la herramienta de extrusión de Freecad y darle grosor ha s
 
 </center>
 
+[**FCStd**](https://github.com/Juancams/Mecatronica-Proyecto/blob/main/3D_Models/freecad/top.FCStd)
+
 Ahora, habría que diseñar dos bases en las que se tuviera en cuenta el hueco de los servos. Además, la medida total de estas dos bases y dejando una pequeña separación en medio para las patas pivote no podría superar los 160mm.
 
 <center>
@@ -108,6 +116,8 @@ Además, al usar la función de extrusión en Freecad, hay que realizarle un peq
 
 </center>
 
+[**FCStd**](https://github.com/Juancams/Mecatronica-Proyecto/blob/main/3D_Models/freecad/base.FCStd)
+
 Y ahora, crearemos los conectores auxiliares. Para ello usaremos directamente Freecad y le hacemos un orificio del grosor de tornillo que estamos usando, que en este caso es de 3mm. El resultado es el siguiente:
 
 <center>
@@ -115,6 +125,8 @@ Y ahora, crearemos los conectores auxiliares. Para ello usaremos directamente Fr
 <img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/auxiliar.png" alt="drawing" width="150"/>
 
 </center>
+
+[**FCStd**](https://github.com/Juancams/Mecatronica-Proyecto/blob/main/3D_Models/freecad/auxiliares.FCStd)
 
 ## Impresión 3D
 Gracias a la universidad, hemos podido imprimir en las impresoras Sigma D25, y también, gracias a la asociación Robotech, hemos podido realizar algunas pruebas de impresión en las Ender 3.
