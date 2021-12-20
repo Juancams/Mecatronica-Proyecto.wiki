@@ -31,6 +31,7 @@ Al final, los parametros de impresión que utilizamos para las piezas finales fu
 * 1 Pata Pivote -> stl
 * 1 Base Delantera -> stl
 * 1 Base Trasera -> stl
+* 1 Top -> stl
 * 8 Auxiliares -> stl
 
 <center>
@@ -39,10 +40,21 @@ Al final, los parametros de impresión que utilizamos para las piezas finales fu
 
 </center>
 
-Al final, el resultado de las piezas tras un total aproximado de 9 horas es el siguiente:
+## Resultado Final
+Los tiempos aproximados de impresión de cada una de las piezas, teniendo en cuenta los parametros descritos anteriormente y utilizando la Sigma D25 han sido los siguientes:
+| Componente | Tiempo c/u | Unidades | Tiempo Total |
+|----- |  :---:  |  :---:  |  :---:  |
+| Patas | 1 hora 30 minutos | 2 | 3 horas |
+| Pata Pivote | 1 hora | 1 | 1 hora |
+| Base Delantera | 1 hora | 1 | 1 hora |
+| Base Trasera | 1 hora | 1 | 1 hora |
+| Top | 2 horaa 30 minutos| 1 | 2 horas 30 minutos|
+| Auxiliares | 12 minutos | 8 | 1 hora 36 minutos |
+| | | **TOTAL** | **10 horas** |
 
+Por último, tras 10 horas aproximadas de impresión, los diseños finales de cada pieza son los siguientes:
 <center>
 
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/componentes.png" alt="drawing" width="700"/>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/componentes.jpeg" alt="drawing" width="700"/>
 
 </center>
