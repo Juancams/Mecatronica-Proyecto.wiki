@@ -1,3 +1,5 @@
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/banner/diario.png" alt="drawing" width="1200"/>
+
 En esta página vamos a llevar un registro de todos los diseños, progresos y problemas que hemos tenido durante la construcción de la hormiga.
 
 Hemos decidido dividir los contenidos en tres grupos principales: Locomoción, Estructura General y Proceso de Montaje.
