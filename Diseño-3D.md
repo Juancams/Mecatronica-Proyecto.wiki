@@ -1,7 +1,7 @@
 ## Introducción
-El modelado 3D fue una de las partes más importantes de este proyecto, ya que sin ello no tendriamos ningún robot sobre el que hablar!!.
+El modelado 3D fue una de las partes más importantes de este proyecto, ya que sin ello no tendriamos ningún robot sobre el que hablar.
 
-Como hemos comentado en el apartado Home, la idea de realizar una hormiga robótica surge de la arduino Ant, pero la idea de este proyecto era la reducción de la cantidad de servomotores utilizados y por tanto en el tamaño de esta. Por tanto, basandonos en el robot Freenove Robot Ant Kit, el robot que hemos modelado ha sido el siguiente:
+Como hemos comentado en el apartado Home, la idea de realizar una hormiga robótica surge de la arduino Ant, pero la idea de este proyecto era la reducción de la cantidad de servomotores utilizados y por tanto en el tamaño de esta. Basandonos en el robot Freenove Robot Ant Kit, el robot que hemos modelado ha sido el siguiente:
 
 <center>
 
