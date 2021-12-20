@@ -72,9 +72,15 @@ _Comparativa entre el servo MG90 y el micro servo ES08A_
 
 La idea de nuestra hormiga robótica era que fuera bastante pequeña y lo más ligera posible, para que el robot se pudiera sostener únicamente sobre las patas impresas (las cuales no cuentan con una gran anchura). Con todo esto, decidimos optar por los micro servos ES08A, los cuales nos aportaban la misma funcionalidad pero se relacionaban más con la idea que teníamos en mente.
 
-Finalmente, con el diseño de las patas propuesto anteriormente, conseguimos imprimirlas.
+***
 
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/patas_impresas.jpeg" alt="drawing" width="500"/>
+El problema principal que tuvimos con la impresión 3D es que los agujeros se nos quedaban demasiado pequeños y los tornillos no conseguían pasar a través de ellos.
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/patas_fallidas.jpeg" alt="drawing" width="400"/>
+
+Después de varias tomas, conseguimos imprimir las patas, aunque ahora los agueros se quedaron demasiado grandes. Gracias a que los cabezales de los servos mantienen bastante sujetos los tornillos (entran a presión), decidimos no arriesgarnos más con los agujeros y conformarnos con el resultado.
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/patas_impresas.jpeg" alt="drawing" width="400"/>
 
 ### Base y soportes
 
