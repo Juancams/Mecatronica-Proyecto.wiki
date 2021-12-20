@@ -1,68 +1,81 @@
-# Locomoción
+En esta página vamos a llevar un registro de todos los diseños, progresos y problemas que hemos tenido durante la construcción de la hormiga.
 
-## Movimiento en Trienio
+Hemos decidido dividir los contenidos en tres grupos principales: Locomoción, Estructura General y Proceso de Montaje.
 
-El movimiento en trienio es la locomoción propia que utilizan los insectos.
+## Locomoción
 
-Para un robot hexápodo, contamos con tres extremidades a la derecha y tres a la izquierda.
+La locomoción o movimiento es la base de nuestra hormiga. Según su movimiento, tendríamos que diseñar el resto de componentes de una manera o de otra.
 
-El comportamiento consiste en mover tres patas del mismo lado mientras nos apoyamos con el resto.
+### Movimiento en Trípode
 
-El fallo que le encontramos a este diseño es que no se nos ocurría ninguna manera de conseguir dicho comportamiento utilizando menos de un servo por cada pata.
+El movimiento en trienio es la locomoción que utilizan los insectos. Consiste en mantener siempre tres patas apoyadas sobre el suelo para mantener el equilibrio, formando un trípode. 
 
-## Movimiento de Arrastre
 
-Este tipo de locomoción es similar a las muletas.
+### Movimiento de Arrastre
 
-Utilizando servos de 360º (continua), considerabamos un rango / intervalo de grados, como por ejemplo [0º, 30º], en los cuales las patas están apoyadas sobre el suelo y se "arrastran" de delante hacia atrás.
+Este tipo de locomoción es similar a las muletas, por así decirlo.
 
-Durante el resto de grados, las patas se adelantarían y volverían a dicho intervalo de arrastre.
+Utilizando servos de 360º, rotación continua, considerabamos un rango / intervalo de grados, como por ejemplo [270º, 30º], en los cuales las patas están apoyadas sobre el suelo y se "arrastran" de delante hacia atrás.
 
-El problema principal es que los motores de 360º se nos hacían un poco complicados de utilizar en arduino, no conseguíamos el comportamiento que queríamos.
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/locomocion_muleta.png" alt="drawing" width="750"/>
 
-Además, no conseguíamos visualizar del todo si iba a conseguir mover el robot. 
+Durante el resto de grados ([30º, 270º]), las patas se adelantarían y volverían a arrastrarse para seguir avanzando.
+
+El problema principal de esta locomoción es que los motores de 360º se nos hacían un poco complicados de utilizar en arduino, no conseguíamos el comportamiento que queríamos. 
+
+Tampoco estabamos muy seguros de si íbamos a poder generar movimiento siguiendo esta regla, no sabiamos muy bien cómo coordinar el movimiento de las 6 patas de la hormiga.
 
 ## Movimiento estilo Persona
 
-En la asignatura de Mecatrónica nos enseñaron un modelo de una pinza que conseguía abrir y cerrar utilizando un único motor. Con la ayuda de unos engranajes unidos al servo, las pinzas se comportan en una simetría inversa, abriendo y cerrando.
-
-Diseño de una pinza simple de Juan González:
+En la asignatura de Mecatrónica nos enseñaron un modelo de una pinza simétrica que se conseguía abrir y cerrar utilizando un único motor gracias a unos engranajes unidos a este.
 
 <img src="https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/S03/pinza-simple-sim-04.png" alt="drawing" width="600"/>
 
-Lo que se nos ocurrió fue algo similar a ese planteamiento, utilizar algún tipo de simetría para poder mover varias extremidades con uno o varios motores.
+_Diseño de una pinza simple de Juan González_
 
-Para esta locomoción, las patas delanteras y traseras se moverían similar a como lo hace una persona: primero adelantar una extremidad y luego la otra. Las patas centrales simplemente servirían de apoyo.
+Lo que se nos ocurrió fue algo similar a ese planteamiento, basándonos también en la locomoción que podíamos ver en el proyecto FreeNove mencionado en la Introducción.
 
-Este es el modelo que más se nos acercaba a la simetría que tenía la pinza explicada al principio.
+Utilizando la base teórica de la pinza, podemos conseguir mover varias extremidades utilizando un único motor.
 
-Movimiento aproximado patas delanteras y traseras:
+Las patas delanteras y traseras se moverían a la par, locomoción similar a la de una persona: adelantamos una pierna y luego la otra.
 
 <img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/pata_delantera.gif" alt="drawing" width="400"/>
 
-Movimiento patas centrales - soporte:
+En cuanto a las patas centrales, sirven más para dar rigidez a la hormiga e ir pivotando de manera coordinada mientras conseguimos generar movimiento con el resto de las extremidades.
 
 <img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/pata_central.gif" alt="drawing" width="250"/>
 
+Este último mecanismo nos suponía un reto tanto harware como software, teníamos que encontrar una manera de conseguir anclar las extremidades a los servos y coordinarlos para conseguir una locomoción completa.
 
-# Estructura general
 
-## Base y soportes
 
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/comparativa_bases.jpeg" alt="drawing" width="600"/>
+
+## Estructura general
+
+La estructura general de nuestro robot se basa en una hormiga simplificada, donde los únicos actuadores que tenemos por el momento son los servos.
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/componentes.jpeg" alt="drawing" width="600"/>
 
 ## Patas
 
-Basándonos en las patas de la hormiga Arduino Ant, queríamos reducir su tamaño aproximadamente la mitad, además de poder conseguir una locomoción utilizando el menor número de servos.
+Basándonos en las patas de la hormiga Arduino Ant, queríamos reducir su tamaño aproximadamente la mitad, además de poder conseguir una locomoción utilizando el menor número de servos, como hemos explicado en el apartado de Locomoción.
 
 <img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/comparativa_patas.jpeg" alt="drawing" width="500"/>
 
-Como queríamos a su vez que el tamaño general fuera reducido, decidimos sustituir los servos MG90 por unos microservos ES08A, ya que nos porporcionaban la msima funcionalidad y su tamaño reducido ayudaba a nuestro diseño simplificado.
+A su vez, teníamos que tener en cuenta que el diseño no iba a ser exactamente como el que se muestra en la imagen superior, si no que tendería a una forma de U invertida para poder tener dos patas en una sola pieza.
+
+FOTO DE LAS PATAS SOLAS
+
+Otra variante que teníamos en cuenta era el tamaño de los servos.
 
 <img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/comparativa_motores.jpeg" alt="drawing" width="500"/>
 
+### Base y soportes
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/comparativa_bases.jpeg" alt="drawing" width="600"/>
+
 # Proceso de montaje
 
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/robot_bases.png" alt="drawing" width="600"/>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/robot_bases.png" alt="drawing" width="700"/>
 
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/robot_completo.jpeg" alt="drawing" width="600"/>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/robot_completo_recortado.png" alt="drawing" width="500"/>
