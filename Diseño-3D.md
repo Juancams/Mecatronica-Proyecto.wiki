@@ -9,6 +9,31 @@ Como hemos comentado en el apartado Home, la idea de realizar una hormiga robót
 
 </center>
 
+## Nuestras primeras patas
+Para poder realizarlas, primero teniamos que escoger un cabezal. El cabezal que elegimos media en torno a los 50-55 mm por lo que realizamos un primer rectangulo en la que añadiriamos los agujeros para el cabezal.
+
+<center>
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/figures/base_pata.png" alt="drawing" width="700"/>
+
+</center>
+
+Ahora, habria que extender las patas para que el robot no fuese tan pequeó, que sobresaliesen un poco por fuera. A parte de extenderlo, decidimos darle esa forma para que pareciesen mas unas patas de hormiga.
+
+<center>
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/figures/base_pata2.png" alt="drawing" width="700"/>
+
+</center>
+
+Por último, habría que importarlas a FreeCad donde usariamos la herramienta de extrusión para darle grosor y le añadiriamos a sus extremos unas patas mas largas, con lo que conseguiriamos que nuestro robot tuviese una altura de unos 6cm. Ademas, le añadiriamos una pequeña bolita al final para representar "el pie" de la pata.
+
+<center>
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/iamges/patas.png" alt="drawing" width="700"/>
+
+</center>
+
 ## Impresión 3D
 Gracias a la universidad, hemos podido imprimir en las impresoras Sigma D25, y también, gracias a la asociación Robotech, hemos podido realizar algunas pruebas de impresión en las Ender 3.
 
