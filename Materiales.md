@@ -1,3 +1,5 @@
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/banner/materiales.png" alt="drawing" width="1200"/>
+
 ## Introducción
 Si alguno de los que está leyendo esta página está interesado en recrear su propia hormiga robótica, en este apartado os dejamos una lista de todos los materiales necesarios para poder hacerlo y paginas recomendadas para su compra.
 
