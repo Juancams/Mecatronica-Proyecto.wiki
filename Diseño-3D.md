@@ -9,13 +9,19 @@ Como hemos comentado en el apartado Home, la idea de realizar una hormiga robót
 
 </center>
 
-## ¿Como hemos impreso las piezas?
+## Impresión 3D
 Gracias a la universidad, hemos podido imprimir en las impresoras Sigma D25, y también, gracias a la asociación Robotech, hemos podido realizar algunas pruebas de impresión en las Ender 3.
 
 Los primeros diseños que realizamos, que en este caso son los de las patas, tenian los siguientes parametros:
 * Velocidad de 80mm/s
 * Infill del 10%
 * Altura de capa de 0.3
+
+<center>
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/impresora_lenta.png" alt="drawing" width="300"/>
+
+</center>
 
 Gracias a estos parametros, podriamos realizar una impresión mucho mas rapida y poder detectar fallos de agujeros o tamaños mas rapido. Algunas de las pruebas que realizamos fueron las siguientes:
 
@@ -29,6 +35,12 @@ Al final, los parametros de impresión que utilizamos para las piezas finales fu
 * Velocidad de 45mm/s
 * Infill del 20%
 * Altura de capa de 0.15
+
+<center>
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/impresora_rapida.png" alt="drawing" width="400"/>
+
+</center>
 
 ## Piezas
 * 2 Patas -> stl
