@@ -33,8 +33,13 @@ for (pos = 102; pos <= 122; pos++) {
     servo2.write(pos);
     delay(10);
 }
-
 ```
+Poniendo a la hormiga en la siguiente situación:
+
+<center>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/robot_completo.png" alt="drawing" width="400"/>
+</center>
+
 El resto de ejecuciones serán repetitivas constando de 4 pasos diferentes a llevar a cabo, y sin volver a tener en cuenta el punto de inicio de nuestros servos como hicimos en la primera ejecución.
 
 El primer bucle hace que nuestros servos de desplazamiento giren 60º en sentido horario, una vez terminado, volvemos a pivotar con el siguiente bucle:
