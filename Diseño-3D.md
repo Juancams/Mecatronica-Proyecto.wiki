@@ -7,7 +7,7 @@ Como hemos comentado en el apartado Home, la idea de realizar una hormiga robót
 
 <center>
 
-<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/hormiga.png" alt="drawing" width="700"/>
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/hormiga.png" alt="drawing" width="800"/>
 
 </center>
 
