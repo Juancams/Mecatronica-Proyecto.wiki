@@ -1,3 +1,5 @@
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/banner/software.png" alt="drawing" width="1200"/>
+
 ## Introducción
 El diseño de un algoritmo capaz de coordinar y poner en funcionamiento las patas de la hormiga fue un proceso sencillo de abordar en la teoría pero dificil de implementar en la realidad.
 
