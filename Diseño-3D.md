@@ -1,3 +1,5 @@
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/banner/dis_3d.png" alt="drawing" width="1200"/>
+
 ## Introducción
 El modelado 3D fue una de las partes más importantes de este proyecto, ya que sin ello no tendriamos ningún robot sobre el que hablar.
 
