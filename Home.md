@@ -1,7 +1,5 @@
 <img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/banner/inicio.png" alt="drawing" width="1200"/>
 
-## HORMIGA ROBÓTICA.
-
 Hola!
 
 Somos [Roxana Aanei](https://github.com/RoxanaAN), [Juan Carlos Manzanares](https://github.com/Juancams) y [Marina Gil](https://github.com/marinagilpen), tres estudiantes de último año de la carrera Ingeniería Robótica Software (URJC).
