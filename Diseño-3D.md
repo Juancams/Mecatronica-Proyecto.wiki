@@ -38,3 +38,11 @@ Al final, los parametros de impresión que utilizamos para las piezas finales fu
 <img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/piezas.png" alt="drawing" width="700"/>
 
 </center>
+
+Al final, el resultado de las piezas tras un total aproximado de 9 horas es el siguiente:
+
+<center>
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/componentes.png" alt="drawing" width="700"/>
+
+</center>
