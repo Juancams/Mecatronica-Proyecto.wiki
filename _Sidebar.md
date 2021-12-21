@@ -12,4 +12,4 @@
 
 * [**Diseño Software**](https://github.com/Juancams/Mecatronica-Proyecto/wiki/Diseño-Software)
 
-* [**Conclusiones**](https://github.com/Juancams/Mecatronica-Proyecto/wiki/Conclusiones-y-Resultado-Final)
+* [**Conclusiones**](https://github.com/Juancams/Mecatronica-Proyecto/wiki/Conclusiones)
