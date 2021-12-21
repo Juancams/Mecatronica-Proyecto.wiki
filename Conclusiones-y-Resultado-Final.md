@@ -17,3 +17,13 @@ Nosotros estamos muy contentos con el resultado que hemos conseguido alcanzar, p
 ***
 
 Finalmente, pensamos que, como proyecto base, hemos hecho un buen trabajo. 
+
+Aquí dejamos un pequeño ejemplo de su primera locomoción, en vez de darla como fallida, hemos dicho que está "bailando":
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/movement/hormiga_bailando.gif" alt="drawing" width="800"/>
+
+Después de varias pruebas de código en Arduino IDE, conseguimos coordinar las patas para otorgarle movimiento:
+
+<img src="https://github.com/Juancams/Mecatronica-Proyecto/blob/main/images/movement/resultado_final.gif" alt="drawing" width="800"/>
+
+
