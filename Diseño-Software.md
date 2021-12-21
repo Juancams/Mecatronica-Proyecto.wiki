@@ -54,7 +54,7 @@ for (pos = 124; pos >= 64; pos--) {
 
 for (pos = 122; pos >= 82; pos--) {
     servo2.write(pos);
-    delay(10); // Wait for 15 millisecond(s)
+    delay(10);
 }
 ```
 <center>
