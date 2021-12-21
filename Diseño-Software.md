@@ -49,7 +49,7 @@ El primer bucle hace que nuestros servos de desplazamiento giren 60º en sentido
 for (pos = 124; pos >= 64; pos--) {
     servo1.write(pos);
     servo3.write(pos);
-    delay(10); // Wait for 15 millisecond(s)
+    delay(10);
 }
 
 for (pos = 122; pos >= 82; pos--) {
@@ -68,12 +68,12 @@ A continuación hacemos que nuestros servos de desplazamiento giren 60º en sent
 for (pos = 64; pos <= 124; pos++) {
     servo1.write(pos);
     servo3.write(pos);
-    delay(10); // Wait for 15 millisecond(s)
+    delay(10);
 }
 
 for (pos = 82; pos <= 122; pos++) {
     servo2.write(pos);
-    delay(10); // Wait for 15 millisecond(s)
+    delay(10);
 }
 ```
 
